@@ -1,0 +1,6 @@
+INSERT INTO books (title, author, publication_year, description) VALUES
+('Clean Code', 'Robert C. Martin', 2008, 'A Handbook of Agile Software Craftsmanship'),
+('Effective Java', 'Joshua Bloch', 2018, 'Best practices for the Java platform (3rd Edition)'),
+('Spring in Action', 'Craig Walls', 2018, 'Comprehensive guide to Spring framework (5th Edition)'),
+('The Pragmatic Programmer', 'Andrew Hunt, David Thomas', 1999, 'Journey to mastery for programmers'),
+('Design Patterns', 'Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides', 1994, 'Elements of Reusable Object-Oriented Software');
